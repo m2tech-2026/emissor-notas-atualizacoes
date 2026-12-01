@@ -1,6 +1,6 @@
 {
-  "versao": "1.8.9",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.8.9.exe",
-  "sha256": "69d184be9a32414cbb0cb632fb702edc9f4b7f986fa13c44086b41de2c95aff4",
-  "notas": "PIS/COFINS no cadastro do prestador ME/EPP: CST, alíquotas e retenção na fonte."
+  "versao": "1.9.0",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.0.exe",
+  "sha256": "c56eff11e5496e3c22d3b00b5197c99b4da1e7970c1811e8cb7e231c35d01b02",
+  "notas": "NBS vai em todas as notas (ME e MEI); competência pela data da emissão ou pela data do serviço."
 }
