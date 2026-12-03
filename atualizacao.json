@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.1",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.1.exe",
-  "sha256": "dc4d091f4a1ee0f96ae5738d688ab5bb894d39b4b2e4e4a375977d0ea9e1ef26",
-  "notas": "Operação com imóvel (erro E0932): imóvel pelo endereço do tomador ou fixo no cadastro; tipo de operação (art. 254)."
+  "versao": "1.9.2",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.2.exe",
+  "sha256": "ee791e15aae7d3e2ee707bfd19f66e4f12b4e3120fa369d2c9fc67499755e6cf",
+  "notas": "Portal instável: o app tenta de novo sozinho, avisa quais notas não foram confirmadas e oferece reenviar sem duplicar."
 }
