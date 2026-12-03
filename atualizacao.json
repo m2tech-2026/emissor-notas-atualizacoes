@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.2",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.2.exe",
-  "sha256": "ee791e15aae7d3e2ee707bfd19f66e4f12b4e3120fa369d2c9fc67499755e6cf",
-  "notas": "Portal instável: o app tenta de novo sozinho, avisa quais notas não foram confirmadas e oferece reenviar sem duplicar."
+  "versao": "1.9.3",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.3.exe",
+  "sha256": "7bf6a979012fdb5d6dab81762feac7993ba0d5c477b4d8c5dc22a3a2e7e21249",
+  "notas": "Prévia sempre mostra o quadro de informações complementares."
 }
