@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.5",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.5.exe",
-  "sha256": "f4bac624cbad5f85c49e3c4f4685fb6370605d778b32e5162eb68e155d05516d",
-  "notas": "O 'Próximo nº da DPS' do cadastro agora vale a qualquer momento (antes só na 1ª emissão)."
+  "versao": "1.9.6",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.6.exe",
+  "sha256": "ff245dbb00a8a3758331867a22bc611430cf2f84bd88eac79c86db4b799f5c57",
+  "notas": "Não traz mais nota antiga como 'já existia', mesmo quando o portal não devolve o XML dela."
 }
