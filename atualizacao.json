@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.6",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.6.exe",
-  "sha256": "ff245dbb00a8a3758331867a22bc611430cf2f84bd88eac79c86db4b799f5c57",
-  "notas": "Não traz mais nota antiga como 'já existia', mesmo quando o portal não devolve o XML dela."
+  "versao": "1.9.7",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.7.exe",
+  "sha256": "3f5ee08bb77c9e05f77a319be6a93151b3cf3984d2e769bd35f97b869b31705b",
+  "notas": "Competência 'Mês anterior' agora já vem com o mês passado (antes saía com a data de hoje)."
 }
