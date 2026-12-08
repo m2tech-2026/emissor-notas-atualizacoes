@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.4",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.4.exe",
-  "sha256": "f0d452e30e43f928f4278e4ac805c9002920c964b3b71db298d43763e4f236cc",
-  "notas": "Corrige 'nota já existia': não reaproveita nota antiga de outra competência; emite a nova com o próximo número."
+  "versao": "1.9.5",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.5.exe",
+  "sha256": "f4bac624cbad5f85c49e3c4f4685fb6370605d778b32e5162eb68e155d05516d",
+  "notas": "O 'Próximo nº da DPS' do cadastro agora vale a qualquer momento (antes só na 1ª emissão)."
 }
