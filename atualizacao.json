@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.3",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.3.exe",
-  "sha256": "7bf6a979012fdb5d6dab81762feac7993ba0d5c477b4d8c5dc22a3a2e7e21249",
-  "notas": "Prévia sempre mostra o quadro de informações complementares."
+  "versao": "1.9.4",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.4.exe",
+  "sha256": "f0d452e30e43f928f4278e4ac805c9002920c964b3b71db298d43763e4f236cc",
+  "notas": "Corrige 'nota já existia': não reaproveita nota antiga de outra competência; emite a nova com o próximo número."
 }
