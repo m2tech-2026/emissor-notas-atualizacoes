@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.4",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.4.exe",
-  "sha256": "2a6f91bb96594b141330d76133481450878b4b3ebe7f32fe8ebc24d3ad4e2040",
-  "notas": "Notas para vendedores estrangeiros (tomador do exterior, consumo no Brasil)."
+  "versao": "1.0.5",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.5.exe",
+  "sha256": "d2428ea2d6f8dc0d4835db2202310d70e4cd3d6d7541c3b95eec538e128a0f3c",
+  "notas": "Corrige o erro verificarDps (HTTP 400) e atualiza o motor de emissão (igual ao Emissor Rápido 1.9.9)."
 }
