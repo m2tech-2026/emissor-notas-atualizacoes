@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.7",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.7.exe",
-  "sha256": "3f5ee08bb77c9e05f77a319be6a93151b3cf3984d2e769bd35f97b869b31705b",
-  "notas": "Competência 'Mês anterior' agora já vem com o mês passado (antes saía com a data de hoje)."
+  "versao": "1.9.8",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.8.exe",
+  "sha256": "6411e62e85239632db061fe150da915d2eea8f01b2065a2d6301850fb561c60d",
+  "notas": "Tributação federal: retenção de PIS/COFINS/CSLL sai como '0 - não retidos' (igual ao portal); importar nota de exemplo também traz o PIS/COFINS."
 }
