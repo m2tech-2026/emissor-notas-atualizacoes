@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.9",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.9.exe",
-  "sha256": "3d6c5a5d488c7a0ca42a3b31dc858bce6d9a2283b284878fe03bf456ba081703",
-  "notas": "Barra de emissão fixa no pé da tela, com o mês a emitir."
+  "versao": "1.0.10",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.10.exe",
+  "sha256": "ff38f19c156f582fdf9decf720063e1825f722a71e00e56954c85658f471bfd5",
+  "notas": "Erro E0120 (inscrição municipal): o programa tira a IM do cadastro e reenvia sozinho."
 }
