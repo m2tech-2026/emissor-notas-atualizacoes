@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.3",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.3.exe",
-  "sha256": "4c4c4c4ae92d89ef55b2ec7ce4312c0a1969dbebc5e3589b5689008cd0f4979e",
-  "notas": "Atualização automática (igual ao Emissor Rápido)."
+  "versao": "1.0.4",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.4.exe",
+  "sha256": "2a6f91bb96594b141330d76133481450878b4b3ebe7f32fe8ebc24d3ad4e2040",
+  "notas": "Notas para vendedores estrangeiros (tomador do exterior, consumo no Brasil)."
 }
