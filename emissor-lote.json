@@ -1,6 +1,6 @@
 {
-  "versao": "1.0.7",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.7.exe",
-  "sha256": "8a94db45a96c8d82c0e4e9c5e54baf9cdab3d7b3524f46451deb6000ffaec4e3",
-  "notas": "Aceita as licenças da MAQ5 TECH (código MQ5L)."
+  "versao": "1.0.8",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.8.exe",
+  "sha256": "ad3c38aa6b69c289cc200546421c3b86a5e073ca21a10069bd3583ce2ad685f3",
+  "notas": "Motor 1.12.0: leiaute novo da SEFIN no teste (corrige E2400 e E1235 indDest)."
 }
