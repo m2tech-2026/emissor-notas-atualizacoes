@@ -1,6 +1,7 @@
 {
-  "versao": "1.0.11",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.11.exe",
-  "sha256": "73e2fbac8a2a89b297501c1d6d550dc9ceb6e5d98bf0b7f058d7fee6360b328b",
-  "notas": "Erro E0240 (CEP fora da base da SEFIN): reenvia sem o endereço do tomador, sozinho."
+  "versao": "1.0.12",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.12.exe",
+  "sha256": "1154e986f889ef4fdab771ab78b6d694bdc0c20a917a1221961046767fa5a0ff",
+  "notas": "Erro de CEP do tomador (E0240/E0234): botão \"Corrigir endereço\" na linha (CEP da rua ou endereço da Receita). Quando o endereço é obrigatório, não é mais retirado.",
+  "data": "10/12/2026"
 }
