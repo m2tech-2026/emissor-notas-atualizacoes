@@ -1,7 +1,7 @@
 {
-  "versao": "1.0.12",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.12.exe",
-  "sha256": "1154e986f889ef4fdab771ab78b6d694bdc0c20a917a1221961046767fa5a0ff",
-  "notas": "Erro de CEP do tomador (E0240/E0234): botão \"Corrigir endereço\" na linha (CEP da rua ou endereço da Receita). Quando o endereço é obrigatório, não é mais retirado.",
+  "versao": "1.0.13",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.13.exe",
+  "sha256": "21398a66d333f5e81add1a763d5ee0fd9d737cf97c39b2ab0dcc8c9b574cf35b",
+  "notas": "Botão \"Atualizar\" no topo e em Sobre quando há versão nova; verificação a cada 30 min. Inclui a 1.0.12: corrigir endereço/CEP do tomador (E0240/E0234).",
   "data": "10/12/2026"
 }
