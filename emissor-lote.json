@@ -1,7 +1,7 @@
 {
-  "versao": "1.0.14",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.14.exe",
-  "sha256": "e58b51af1bf9793e8407664cba87b769daacef0e6117c18d311828f7b3b68c35",
-  "notas": "Nova opção \"Prestação de serviços\": planilha modelo para o cliente preencher (uma nota por linha, com descrição, endereço, data e ISS retido próprios).",
+  "versao": "1.0.15",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.15.exe",
+  "sha256": "c2d2c831bbd6c9342d403960a467d2574f29d4276c09ff55126f8b293af14fdb",
+  "notas": "Planilha modelo de serviços simples e colorida para o cliente (7 colunas; bairro/cidade pelo CEP).",
   "data": "14/12/2026"
 }
