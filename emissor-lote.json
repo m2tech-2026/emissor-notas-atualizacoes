@@ -1,7 +1,7 @@
 {
-  "versao": "1.0.13",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.13.exe",
-  "sha256": "21398a66d333f5e81add1a763d5ee0fd9d737cf97c39b2ab0dcc8c9b574cf35b",
-  "notas": "Botão \"Atualizar\" no topo e em Sobre quando há versão nova; verificação a cada 30 min. Inclui a 1.0.12: corrigir endereço/CEP do tomador (E0240/E0234).",
-  "data": "10/12/2026"
+  "versao": "1.0.14",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorLote-Setup-1.0.14.exe",
+  "sha256": "e58b51af1bf9793e8407664cba87b769daacef0e6117c18d311828f7b3b68c35",
+  "notas": "Nova opção \"Prestação de serviços\": planilha modelo para o cliente preencher (uma nota por linha, com descrição, endereço, data e ISS retido próprios).",
+  "data": "14/12/2026"
 }
