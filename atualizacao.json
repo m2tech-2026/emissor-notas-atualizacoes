@@ -1,6 +1,6 @@
 {
-  "versao": "2.0.0",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-2.0.0.exe",
-  "sha256": "c9a4fb1d97425d5a2d13d43239680984b875158200c7012fe610143872993730",
-  "notas": "Serviço prestado em outra cidade: campo 📍 em cada nota; digite a cidade e o app acha o código IBGE."
+  "versao": "2.1.0",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-2.1.0.exe",
+  "sha256": "0d8c52ee2118a8761a682dfe4c2ecb1e5a2d0b938e3854ba207f3abc89ded9eb",
+  "notas": "MEI: planilha de faturamento na pasta do cliente (mês a mês, % do limite, gráfico e alerta) e barra do limite na tela de emissão."
 }
