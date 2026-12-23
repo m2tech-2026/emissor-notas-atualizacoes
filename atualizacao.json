@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.9",
-  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-1.9.9.exe",
-  "sha256": "52b8fee149b26522a912f913990d6892d981d15878b3b992411e408b0d7e6017",
-  "notas": "PIS/COFINS padrão como no portal: CST 00 (Nenhum) e 0 (PIS/COFINS/CSLL não retidos)."
+  "versao": "2.0.0",
+  "url": "https://raw.githubusercontent.com/m2tech-2026/emissor-notas-atualizacoes/main/instaladores/EmissorNotasRapido-Setup-2.0.0.exe",
+  "sha256": "c9a4fb1d97425d5a2d13d43239680984b875158200c7012fe610143872993730",
+  "notas": "Serviço prestado em outra cidade: campo 📍 em cada nota; digite a cidade e o app acha o código IBGE."
 }
